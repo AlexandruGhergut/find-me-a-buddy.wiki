@@ -1,4 +1,4 @@
-Development workflow
+## Development workflow
 
 We have two branches:
 1) master (stable version. We will deploy only from this branch)
