@@ -16,4 +16,6 @@ When you're done and want to open a pull request, push your branch to this repos
 
 `git push origin my_branch`
 
-When you visit [repository](https://github.com/AlexandruGhergut/find-me-a-buddy) again, Github should give you the option of opening a pull request.
+When you visit [repository](https://github.com/AlexandruGhergut/find-me-a-buddy) again, Github should give you the option of opening a pull request against the dev branch.
+
+Merge your feature when you get approval from 1 or 2 team members.
